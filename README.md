@@ -17,10 +17,22 @@ Software engineer at an early-stage startup [AI20Labs](https://www.linkedin.com/
 Also: AWS Certified Cloud Practitioner CLF-C02 course (Udemy); Amazon Full Stack Web Development (Coursera).
 
 **Public here**
-- `fullstackopen-exercises`: University of Helsinki Full Stack Open (React, Node, MongoDB) exercise solutions.
-- `FarmConnect`: Kotlin/Android agricultural marketplace with Firebase Auth and Firestore (M.S. project).
-- `Leetcode-Solutions`: Python.
-- `ShareWheels`, `Countries_Quiz`, `csci6060_Project4`: Android coursework in Java.
-- Academic systems work (Python DNS-over-HTTPS forwarder, TCP traceroute on raw sockets, Java RMI concurrency control) is being added.
+
+Repositories whose names start with `uga-ms-` are coursework from my M.S. in Computer Science at the University of Georgia (UGA).
+
+- [`knowidea-assessment`](https://github.com/adityadeval/knowidea-assessment): Chief of Staff Agent, a Telegram bot in Python that reads a Gmail inbox through an email MCP server and alerts on the emails that need attention.
+- Networks and distributed systems:
+  - [`uga-ms-dns-forwarder-doh`](https://github.com/adityadeval/uga-ms-dns-forwarder-doh): DNS forwarder in Python with a deny list and DNS-over-HTTPS upstream.
+  - [`uga-ms-parallel-https-downloader`](https://github.com/adityadeval/uga-ms-parallel-https-downloader): parallel HTTPS downloader in C with sockets, OpenSSL and pthreads.
+  - [`uga-ms-rmi-distributed-locking`](https://github.com/adityadeval/uga-ms-rmi-distributed-locking): shared string array with per-element read/write locks over Java RMI.
+  - [`uga-ms-tcp-traceroute`](https://github.com/adityadeval/uga-ms-tcp-traceroute): traceroute with TCP SYN probes in Python.
+  - [`uga-ms-traceroute-latency-stats`](https://github.com/adityadeval/uga-ms-traceroute-latency-stats): per-hop latency statistics and box plots from repeated traceroute runs.
+- Android:
+  - [`uga-ms-android-farmconnect`](https://github.com/adityadeval/uga-ms-android-farmconnect): agricultural marketplace in Kotlin with Firebase Auth and Firestore.
+  - [`uga-ms-android-sharewheels`](https://github.com/adityadeval/uga-ms-android-sharewheels): ride sharing for students in Java with Firebase.
+  - [`uga-ms-android-countries-quiz`](https://github.com/adityadeval/uga-ms-android-countries-quiz): quiz app with SQLite and ViewPager2.
+  - [`uga-ms-android-master-detail-fragments`](https://github.com/adityadeval/uga-ms-android-master-detail-fragments), [`uga-ms-android-country-info`](https://github.com/adityadeval/uga-ms-android-country-info), [`uga-ms-android-frugal-shopper`](https://github.com/adityadeval/uga-ms-android-frugal-shopper): smaller course apps in Java.
+- [`fullstackopen-exercises`](https://github.com/adityadeval/fullstackopen-exercises): University of Helsinki Full Stack Open (React, Node, MongoDB) exercise solutions.
+- [`Leetcode-Solutions`](https://github.com/adityadeval/Leetcode-Solutions): Python.
 
 [LinkedIn](https://www.linkedin.com/in/adityadeval) · adityadeval2024@gmail.com · Athens, GA
