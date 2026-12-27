@@ -20,7 +20,7 @@ Also: AWS Certified Cloud Practitioner CLF-C02 course (Udemy); Amazon Full Stack
 
 Repositories whose names start with `uga-ms-` are coursework from my M.S. in Computer Science at the University of Georgia (UGA).
 
-- [`knowidea-assessment`](https://github.com/adityadeval/knowidea-assessment): Chief of Staff Agent, a Telegram bot in Python that reads a Gmail inbox through an email MCP server and alerts on the emails that need attention.
+- [`chief-of-staff-agent`](https://github.com/adityadeval/chief-of-staff-agent): Chief of Staff Agent, a Telegram bot in Python that reads a Gmail inbox through an email MCP server and alerts on the emails that need attention.
 - Networks and distributed systems:
   - [`uga-ms-dns-forwarder-doh`](https://github.com/adityadeval/uga-ms-dns-forwarder-doh): DNS forwarder in Python with a deny list and DNS-over-HTTPS upstream.
   - [`uga-ms-parallel-https-downloader`](https://github.com/adityadeval/uga-ms-parallel-https-downloader): parallel HTTPS downloader in C with sockets, OpenSSL and pthreads.
