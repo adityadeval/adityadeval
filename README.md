@@ -32,6 +32,11 @@ Repositories whose names start with `uga-ms-` are coursework from my M.S. in Com
   - [`uga-ms-android-sharewheels`](https://github.com/adityadeval/uga-ms-android-sharewheels): ride sharing for students in Java with Firebase.
   - [`uga-ms-android-countries-quiz`](https://github.com/adityadeval/uga-ms-android-countries-quiz): quiz app with SQLite and ViewPager2.
   - [`uga-ms-android-master-detail-fragments`](https://github.com/adityadeval/uga-ms-android-master-detail-fragments), [`uga-ms-android-country-info`](https://github.com/adityadeval/uga-ms-android-country-info), [`uga-ms-android-frugal-shopper`](https://github.com/adityadeval/uga-ms-android-frugal-shopper): smaller course apps in Java.
+- LLM applications, data mining and databases:
+  - [`uga-ms-diabetes-llm-analysis`](https://github.com/adityadeval/uga-ms-diabetes-llm-analysis): web tool that analyses CDC diabetes reports with an LLM, in Flask, LangChain, GPT-3.5 and Angular.
+  - [`uga-ms-diabetes-detection-random-forest`](https://github.com/adityadeval/uga-ms-diabetes-detection-random-forest): diabetes detection on the Pima Indians dataset with feature engineering and a Random Forest classifier.
+  - [`uga-ms-dbms-pro-kabaddi-analysis`](https://github.com/adityadeval/uga-ms-dbms-pro-kabaddi-analysis): Pro Kabaddi League analysis with pandas normalisation, a MySQL schema of eight tables and a Java JDBC web app.
+  - [`uga-ms-dbms-employees-jdbc-webapp`](https://github.com/adityadeval/uga-ms-dbms-employees-jdbc-webapp): Java web app (JDBC, Servlet/JSP, MySQL) with six analytic SQL queries.
 - [`fullstackopen-exercises`](https://github.com/adityadeval/fullstackopen-exercises): University of Helsinki Full Stack Open (React, Node, MongoDB) exercise solutions.
 - [`Leetcode-Solutions`](https://github.com/adityadeval/Leetcode-Solutions): Python.
 
